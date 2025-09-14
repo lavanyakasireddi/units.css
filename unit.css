@@ -1,0 +1,42 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box
+}
+.header{
+    border:2px solid red;
+    display:flex;
+    justify-content: space-between;
+    background-color: red;
+    color: white;
+   
+    padding:10px;
+    font-size: larger;
+}
+.icon{
+    display:none;
+    font-size: 3rem;
+}
+img{
+    width: 100px;
+}
+.check{
+    display:none; 
+}
+@media screen and (width<=600px){
+    .icon{
+        display:block;
+    }
+    .header{
+        display:none;
+    }
+    #menu:checked~.header{
+        display:block;
+        
+    }
+    img{
+        display:none;
+        
+    }
+
+}
